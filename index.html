@@ -285,6 +285,25 @@
         transform: scale(1.05);
       }
 
+      .video-container {
+        position: relative;
+        width: 100%;
+        padding-bottom: 56.25%;
+        margin: 30px 0;
+        border-radius: 16px;
+        overflow: hidden;
+        box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+      }
+
+      .video-container iframe {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        border: none;
+      }
+
       footer {
         text-align: center;
         padding: 20px;
@@ -421,6 +440,15 @@
       </ul>
 
       <h2 class="action">Co potřebujeme od vás</h2>
+
+      <div class="video-container">
+        <iframe
+          src="https://www.youtube.com/embed/CyhH_YH4wJ0"
+          title="Návod na registraci do nové aplikace"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          allowfullscreen
+        ></iframe>
+      </div>
 
       <div class="cta-section">
         <h3>Připojte se k nové aplikaci! 🚀</h3>
